@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#fb6647"/><stop offset=".62" stop-color="#ffb460"/><stop offset="1" stop-color="#f77048"/></linearGradient>
+<filter id="n"><feTurbulence baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="a" d="M0 0C155 17 160 145 350 90S690 10 900 150V500H0Z"/>
+<path id="b" d="M0 90Q126 13 310 99T640 87Q812 -24 900 0V500H0Z"/></defs>
+<path fill="url(#s)" d="M0 0H900V506H0Z"/>
+<circle cx="704" cy="151" r="94" fill="#ffe397"/>
+<use href="#a" y="100" fill="#ff9157"/><use href="#b" y="150" fill="#fb5640"/>
+<use href="#a" y="183" fill="#db3835"/><use href="#b" y="215" fill="#aa2640"/>
+<use href="#a" y="267" fill="#6a243f"/><use href="#b" y="297" fill="#391e37"/>
+<use href="#a" y="356" fill="#211a2a"/><use href="#b" y="375" fill="#131419"/>
+<path filter="url(#n)" opacity=".28" d="M0 0H900V506H0Z"/>
+<path stroke="#341929" fill="none" stroke-width="4" d="M104 103q15 -4 23 8 5-16 22-17m11-30q10 0 16 8 5-10 16-10m-10 77q9-3 18 3 3-10 13-14"/>
+</svg>

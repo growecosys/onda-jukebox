@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Onda — Jukebox</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap bar"><strong class="brand"><svg width="39" height="36" viewBox="0 0 39 36" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M4 15v7M12 8v20M20 4v28M28 11v14M36 16v4"/></svg>onda</strong>
+<nav><button id="home" class="active">Jukebox</button><button id="lists">Playlists</button><button id="setup">Contratos</button></nav>
+<span class="net"><i></i> Sepolia</span><button id="wallet" class="lime"><span data-i="wallet"></span>Conectar carteira</button></div></header>
+<main class="wrap"><div class="heading"><h1>Sala de som</h1><button id="mode">Modo local</button><button id="add" class="lime"><span data-i="plus"></span>Adicionar música</button></div>
+<section class="layout"><div class="deck"><div id="screen"><div id="cover"><div class="record"></div><span class="stamp">ONDA <b>✳</b> FM</span></div><div id="video"></div></div><div class="transport"><button class="play lime" id="play" aria-label="Reproduzir"><span data-i="play"></span></button><div class="info"><small id="status">AGUARDANDO</small><h2 id="title">Nenhuma música tocando</h2></div><a id="external" hidden target="_blank" rel="noopener">Spotify</a><button id="end" title="Finalizar faixa" aria-label="Finalizar faixa"><span data-i="skip"></span></button></div></div>
+<aside><div class="row"><h2>Fila de reprodução</h2><b id="count">0</b><button id="refresh" aria-label="Atualizar fila"><span data-i="refresh"></span></button></div><div id="queue"></div><div class="prices" id="prices"></div></aside></section>
+<section class="discover"><div class="row"><h2>Seleção da casa</h2><div class="spacer"></div><button id="prev" aria-label="Seleção anterior">‹</button><button id="next" aria-label="Próxima seleção">›</button></div><div id="cards"></div></section>
+<footer><span id="details"></span><button id="deploy">Configurar Sepolia</button></footer></main>
+<dialog id="dialog"><div class="row"><h2 id="caption"></h2><button id="close" aria-label="Fechar">×</button></div><section id="body"></section><div id="message" role="status"></div></dialog><div id="toast" role="status"></div>
+<script type="module" src="app.js"></script></body></html>

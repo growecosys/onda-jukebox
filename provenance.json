@@ -1,0 +1,76 @@
+{
+  "project": "appgprj_6b20cde277648191987cc7ba228bcf4a",
+  "version": 2,
+  "commit": "20ae3e0f6ff5443908c6b9faf54d8b4d278ae358",
+  "tree": "34afdccae83a04c1fd1f2ac51600ec349891b149",
+  "hosting": "cloudflare",
+  "access": "custom",
+  "files": [
+    {
+      "path": ".openai/hosting.json",
+      "mode": "100644",
+      "original": "650bed1e42db2269ff5564229c5a6fa656d57e20",
+      "portable": "628d9bf17ffbb5fb5035406df4a0063f8ef2d3a9"
+    },
+    {
+      "path": "dist/Jukebox.json",
+      "mode": "100644",
+      "original": "afe41ee9deda246edf4c49689bace8c3accb968b",
+      "portable": "afe41ee9deda246edf4c49689bace8c3accb968b"
+    },
+    {
+      "path": "dist/Jukebox.sol",
+      "mode": "100644",
+      "original": "781676df5c465dd23c23f4b395a4465dba371f42",
+      "portable": "781676df5c465dd23c23f4b395a4465dba371f42"
+    },
+    {
+      "path": "dist/OndaTest.json",
+      "mode": "100644",
+      "original": "a51ad25533c6ee3d0cc36b32d909914a258e8e44",
+      "portable": "a51ad25533c6ee3d0cc36b32d909914a258e8e44"
+    },
+    {
+      "path": "dist/OndaTest.sol",
+      "mode": "100644",
+      "original": "39bd49736c07f88f7fb8a4991a065b9fc7ab71ad",
+      "portable": "39bd49736c07f88f7fb8a4991a065b9fc7ab71ad"
+    },
+    {
+      "path": "dist/app.js",
+      "mode": "100644",
+      "original": "788c595b51aa8077ff407ac03a09420e3662cc92",
+      "portable": "788c595b51aa8077ff407ac03a09420e3662cc92"
+    },
+    {
+      "path": "dist/art.svg",
+      "mode": "100644",
+      "original": "078536421cef5cbf3f96a36e34ecd7cbd62c8a81",
+      "portable": "078536421cef5cbf3f96a36e34ecd7cbd62c8a81"
+    },
+    {
+      "path": "dist/ethers.min.js",
+      "mode": "100644",
+      "original": "8b1bb8fb32192a266cbe2cf27983c71a69ba7d4c",
+      "portable": "8b1bb8fb32192a266cbe2cf27983c71a69ba7d4c"
+    },
+    {
+      "path": "dist/index.html",
+      "mode": "100644",
+      "original": "582998b9e7f1e8bda5cbe390b7b21d72a0cba274",
+      "portable": "582998b9e7f1e8bda5cbe390b7b21d72a0cba274"
+    },
+    {
+      "path": "dist/network.json",
+      "mode": "100644",
+      "original": "116f446cc0b2d2029969d5d232c8ffac00b6e42d",
+      "portable": "116f446cc0b2d2029969d5d232c8ffac00b6e42d"
+    },
+    {
+      "path": "dist/style.css",
+      "mode": "100644",
+      "original": "c7c9e943287ac35e2391c244e8a78f43aa325704",
+      "portable": "c7c9e943287ac35e2391c244e8a78f43aa325704"
+    }
+  ]
+}
